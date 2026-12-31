@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sam's Club Rewards - Get a $500 Gift Card</title>
+  <!-- Load Google Fonts: Inter & Georgia/Playfair fallback for Sam's serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            royalBlue: '#0a3d8f',
+            royalBlueDark: '#072e6e',
+            samsNavy: '#004990',
+            samsLightBlue: '#0080c6',
+            samsGreen: '#69b342',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#f3f4f6] text-[#111827] font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- 1. Top Navigation Header Bar -->
+  <header class="w-full bg-[#0a3d8f] text-white shadow-sm sticky top-0 z-30">
+    <div class="max-w-[460px] mx-auto px-5 py-3.5 flex items-center justify-between">
+      <div class="text-[19px] sm:text-[20px] tracking-[-0.01em] leading-none">
+        <strong class="font-extrabold">Sam's Club</strong>
+        <span class="font-normal opacity-95 ml-1">Rewards</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Centered Container -->
+  <main class="flex-1 w-full max-w-[460px] mx-auto bg-white shadow-[0_4px_24px_rgba(0,0,0,0.05)] pb-24">
+
+    <!-- 2. Hero Section -->
+    <section class="px-5 pt-6 pb-8 text-center">
+
+      <!-- Rounded Gift Card Banner Container -->
+      <div class="relative w-full aspect-[16/10] rounded-[18px] overflow-hidden bg-gradient-to-br from-[#005aa7] via-[#004990] to-[#003366] shadow-[0_12px_28px_rgba(0,73,144,0.28)] border border-white/10 flex items-center justify-center p-5 select-none">
+        
+        <!-- Subtle decorative light arcs -->
+        <div class="absolute -left-16 -bottom-16 w-56 h-56 rounded-full bg-[#0080c6]/25 blur-2xl pointer-events-none"></div>
+        <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-[#69b342]/15 blur-2xl pointer-events-none"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.12),transparent_60%)] pointer-events-none"></div>
+
+        <!-- Top Right: GIFT CARD & $500 -->
+        <div class="absolute top-4 right-4 text-right z-10">
+          <div class="text-[11px] sm:text-[12px] font-bold tracking-[0.12em] uppercase text-white/95 border-b-2 border-[#69b342] pb-0.5 inline-block">
+            GIFT CARD
+          </div>
+          <div class="text-[22px] sm:text-[26px] font-black text-white leading-tight mt-0.5 drop-shadow-sm">
+            $500
+          </div>
+        </div>
+
+        <!-- Crisp Inline SVG: Sam's Club Diamond Logo (matching 165338.jpg) -->
+        <div class="relative z-10 flex items-center justify-center w-full h-full pr-10 sm:pr-12">
+          <svg viewBox="0 0 260 260" class="w-[148px] h-[148px] sm:w-[168px] sm:h-[168px] drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sam's Club Logo">
+            <!-- Outer Navy Blue Diamond -->
+            <polygon points="130,8 252,130 130,252 8,130" fill="#004990" stroke="#ffffff" stroke-width="5" stroke-opacity="0.22" />
+            
+            <!-- Overlapping Light Blue Diamond (Left) -->
+            <polygon points="122,42 156,76 122,110 88,76" fill="#0080c6" />
+            <!-- Overlapping Green Diamond (Right) -->
+            <polygon points="138,42 172,76 138,110 104,76" fill="#69b342" />
+            <!-- Center overlap tint -->
+            <polygon points="130,50 156,76 130,102 104,76" fill="#006b9e" fill-opacity="0.65" />
+
+            <!-- White Serif "Sam's" -->
+            <text
+              x="130"
+              y="162"
+              text-anchor="middle"
+              fill="#ffffff"
+              font-family="Georgia, 'Times New Roman', serif"
+              font-size="60"
+              font-weight="600"
+              letter-spacing="-1.5"
+            >Sam’s</text>
+
+            <!-- White Sans-Serif "CLUB" -->
+            <text
+              x="130"
+              y="196"
+              text-anchor="middle"
+              fill="#ffffff"
+              font-family="Inter, Arial, sans-serif"
+              font-size="23"
+              font-weight="800"
+              letter-spacing="7"
+            >CLUB</text>
+          </svg>
+        </div>
+
+        <!-- Bottom Left subtle tag -->
+        <div class="absolute bottom-3.5 left-4 z-10 text-[10px] font-semibold tracking-[0.08em] uppercase text-white/75">
+          Digital Reward &bull; In-Store &amp; Online
+        </div>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="mt-6 text-[28px] sm:text-[31px] font-extrabold leading-[1.18] tracking-[-0.025em] text-[#111827]">
+        Get a <span style="color:#0a3d8f;">$500 Sam's Club Gift</span> Card!
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="mt-3 text-[15px] leading-[1.55] text-[#4b5563] max-w-[360px] mx-auto">
+        You've been selected for our exclusive rewards program. Complete the steps below to unlock your gift card.
+      </p>
+
+      <!-- Primary Pill-Shaped CTA Button -->
+      <div class="mt-7">
+        <a
+          href="https://linkthem.net/aff_c?offer_id=4252&aff_id=208203"
+          rel="noopener noreferrer"
+          class="w-full py-4 px-6 rounded-full bg-[#0a3d8f] hover:bg-[#072e6e] active:scale-[0.985] text-white font-extrabold text-[18px] flex items-center justify-center gap-2 shadow-[0_10px_24px_rgba(10,61,143,0.32)] transition-all duration-150"
+        >
+          <span aria-hidden="true">🎁</span>
+          <span>Claim Now &rarr;</span>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- 3. "How It Works" Section -->
+    <section class="px-5 pt-2 pb-8" aria-label="How It Works">
+      <h2 class="text-center text-[22px] font-extrabold text-[#111827] tracking-[-0.015em] mb-4">
+        How It Works
+      </h2>
+
+      <ol class="space-y-3">
+        <!-- Step 1 -->
+        <li class="flex items-center gap-3.5 bg-white border border-slate-200/80 rounded-[14px] p-3.5 shadow-[0_2px_8px_rgba(0,0,0,0.03)]">
+          <div class="shrink-0 w-11 h-11 rounded-full bg-[#e6effa] flex items-center justify-center text-[20px] select-none" aria-hidden="true">
+            👆
+          </div>
+          <div>
+            <h3 class="text-[15.5px] font-bold text-[#111827] leading-snug">
+              Click "Claim Now"
+            </h3>
+            <p class="text-[13.5px] text-[#4b5563] leading-snug mt-0.5">
+              Tap the button to get started.
+            </p>
+          </div>
+        </li>
+
+        <!-- Step 2 -->
+        <li class="flex items-center gap-3.5 bg-white border border-slate-200/80 rounded-[14px] p-3.5 shadow-[0_2px_8px_rgba(0,0,0,0.03)]">
+          <div class="shrink-0 w-11 h-11 rounded-full bg-[#e6effa] flex items-center justify-center text-[20px] select-none" aria-hidden="true">
+            ✉️
+          </div>
+          <div>
+            <h3 class="text-[15.5px] font-bold text-[#111827] leading-snug">
+              Enter Your Email &amp; Basic Info
+            </h3>
+            <p class="text-[13.5px] text-[#4b5563] leading-snug mt-0.5">
+              Tell us where to send your gift card.
+            </p>
+          </div>
+        </li>
+
+        <!-- Step 3 -->
+        <li class="flex items-center gap-3.5 bg-white border border-slate-200/80 rounded-[14px] p-3.5 shadow-[0_2px_8px_rgba(0,0,0,0.03)]">
+          <div class="shrink-0 w-11 h-11 rounded-full bg-[#e6effa] flex items-center justify-center text-[20px] select-none" aria-hidden="true">
+            ✅
+          </div>
+          <div>
+            <h3 class="text-[15.5px] font-bold text-[#111827] leading-snug">
+              Complete 3-5 Simple Deals
+            </h3>
+            <p class="text-[13.5px] text-[#4b5563] leading-snug mt-0.5">
+              Quick, easy and free to complete.
+            </p>
+          </div>
+        </li>
+
+        <!-- Step 4 -->
+        <li class="flex items-center gap-3.5 bg-white border border-slate-200/80 rounded-[14px] p-3.5 shadow-[0_2px_8px_rgba(0,0,0,0.03)]">
+          <div class="shrink-0 w-11 h-11 rounded-full bg-[#e6effa] flex items-center justify-center text-[20px] select-none" aria-hidden="true">
+            🛒
+          </div>
+          <div>
+            <h3 class="text-[15.5px] font-bold text-[#111827] leading-snug">
+              Enjoy Your $500 Gift Card!
+            </h3>
+            <p class="text-[13.5px] text-[#4b5563] leading-snug mt-0.5">
+              Delivered to your email once verified.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. "COMMUNITY FEEDBACK" Section -->
+    <section class="px-5 pt-2 pb-6" aria-label="Community Feedback">
+      <!-- Header Row -->
+      <div class="flex items-start justify-between mb-4">
+        <div>
+          <h2 class="text-[15px] font-extrabold tracking-[0.04em] uppercase text-[#111827]">
+            COMMUNITY FEEDBACK
+          </h2>
+          <p class="text-[13px] text-[#6b7280] mt-0.5">
+            4,220 comments
+          </p>
+        </div>
+        <div class="text-[13px] font-medium text-[#6b7280] pt-0.5 select-none">
+          Most Recent &#9662;
+        </div>
+      </div>
+
+      <!-- 3 Stacked Comment Cards -->
+      <div class="space-y-3">
+
+        <!-- Comment 1: Amber L. -->
+        <article class="flex items-start gap-3">
+          <div class="shrink-0 w-10 h-10 rounded-full bg-[#e0f2fe] text-[#0369a1] font-bold text-[14px] flex items-center justify-center shadow-xs mt-1 select-none">
+            AL
+          </div>
+          <div class="flex-1 bg-[#f3f4f6] rounded-[16px] px-4 py-3">
+            <h3 class="text-[14px] font-bold text-[#111827]">Amber L.</h3>
+            <p class="text-[13.5px] leading-[1.45] text-[#374151] mt-1">
+              Used mine on groceries and household essentials all month. Best decision ever! 🛒
+            </p>
+            <div class="mt-2 flex items-center justify-between text-[12px] text-[#6b7280]">
+              <div class="flex items-center gap-2 font-medium">
+                <span class="text-[#0a3d8f] font-semibold">❤️ 54</span>
+                <span>&bull;</span>
+                <span>6h ago</span>
+              </div>
+              <span aria-hidden="true">👍</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Comment 2: Marcus T. -->
+        <article class="flex items-start gap-3">
+          <div class="shrink-0 w-10 h-10 rounded-full bg-[#dcfce7] text-[#15803d] font-bold text-[14px] flex items-center justify-center shadow-xs mt-1 select-none">
+            MT
+          </div>
+          <div class="flex-1 bg-[#f3f4f6] rounded-[16px] px-4 py-3">
+            <h3 class="text-[14px] font-bold text-[#111827]">Marcus T.</h3>
+            <p class="text-[13.5px] leading-[1.45] text-[#374151] mt-1">
+              Smooth process from start to finish. Did the deals, got my card. Simple as that.
+            </p>
+            <div class="mt-2 flex items-center justify-between text-[12px] text-[#6b7280]">
+              <div class="flex items-center gap-2 font-medium">
+                <span class="text-[#0a3d8f] font-semibold">❤️ 41</span>
+                <span>&bull;</span>
+                <span>9h ago</span>
+              </div>
+              <span aria-hidden="true">👍</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Comment 3: Sophie K. -->
+        <article class="flex items-start gap-3">
+          <div class="shrink-0 w-10 h-10 rounded-full bg-[#fce7f3] text-[#be185d] font-bold text-[14px] flex items-center justify-center shadow-xs mt-1 select-none">
+            SK
+          </div>
+          <div class="flex-1 bg-[#f3f4f6] rounded-[16px] px-4 py-3">
+            <h3 class="text-[14px] font-bold text-[#111827]">Sophie K.</h3>
+            <p class="text-[13.5px] leading-[1.45] text-[#374151] mt-1">
+              Picked up a family-size bulk haul and snacks. So grateful for this offer 🎉
+            </p>
+            <div class="mt-2 flex items-center justify-between text-[12px] text-[#6b7280]">
+              <div class="flex items-center gap-2 font-medium">
+                <span class="text-[#0a3d8f] font-semibold">❤️ 99</span>
+                <span>&bull;</span>
+                <span>14h ago</span>
+              </div>
+              <span aria-hidden="true">👍</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. "Frequently Asked Questions" Section -->
+    <section class="px-5 pt-4 pb-2" aria-label="Frequently Asked Questions">
+      <h2 class="text-center text-[23px] font-extrabold text-[#111827] tracking-[-0.02em] mb-4">
+        Frequently Asked Questions
+      </h2>
+
+      <div class="space-y-3" id="sams-faq-list">
+
+        <!-- FAQ 1 -->
+        <div class="sams-faq-card bg-white border border-slate-200/80 rounded-[16px] shadow-[0_2px_10px_rgba(0,0,0,0.03)] overflow-hidden" data-open="true">
+          <button
+            type="button"
+            class="sams-faq-trigger w-full flex items-center justify-between gap-3 text-left px-4 py-4 focus:outline-none"
+            aria-expanded="true"
+          >
+            <span class="text-[16px] font-bold text-[#111827] leading-snug">How does this work?</span>
+            <svg class="sams-faq-chevron w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="sams-faq-content px-4 pb-4 text-[14.5px] leading-[1.55] text-[#4b5563]">
+            Click "Claim Now", enter your details, then complete 3&ndash;5 simple deals from our partners to qualify for your $500 Sam's Club gift card.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="sams-faq-card bg-white border border-slate-200/80 rounded-[16px] shadow-[0_2px_10px_rgba(0,0,0,0.03)] overflow-hidden" data-open="true">
+          <button
+            type="button"
+            class="sams-faq-trigger w-full flex items-center justify-between gap-3 text-left px-4 py-4 focus:outline-none"
+            aria-expanded="true"
+          >
+            <span class="text-[16px] font-bold text-[#111827] leading-snug">How long do the deals take?</span>
+            <svg class="sams-faq-chevron w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="sams-faq-content px-4 pb-4 text-[14.5px] leading-[1.55] text-[#4b5563]">
+            You choose from available deal options at your own pace.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="sams-faq-card bg-white border border-slate-200/80 rounded-[16px] shadow-[0_2px_10px_rgba(0,0,0,0.03)] overflow-hidden" data-open="true">
+          <button
+            type="button"
+            class="sams-faq-trigger w-full flex items-center justify-between gap-3 text-left px-4 py-4 focus:outline-none"
+            aria-expanded="true"
+          >
+            <span class="text-[16px] font-bold text-[#111827] leading-snug">What are deals?</span>
+            <svg class="sams-faq-chevron w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="sams-faq-content px-4 pb-4 text-[14.5px] leading-[1.55] text-[#4b5563]">
+            Deals include trials, app downloads, and simple tasks from our marketing partners. You choose which ones work best for you.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="sams-faq-card bg-white border border-slate-200/80 rounded-[16px] shadow-[0_2px_10px_rgba(0,0,0,0.03)] overflow-hidden" data-open="true">
+          <button
+            type="button"
+            class="sams-faq-trigger w-full flex items-center justify-between gap-3 text-left px-4 py-4 focus:outline-none"
+            aria-expanded="true"
+          >
+            <span class="text-[16px] font-bold text-[#111827] leading-snug">When will I receive my reward?</span>
+            <svg class="sams-faq-chevron w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="sams-faq-content px-4 pb-4 text-[14.5px] leading-[1.55] text-[#4b5563]">
+            Your gift card is delivered digitally within 24&ndash;48 hours after all required steps are completed and verified.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Promotional Offer Disclaimer -->
+      <p class="mt-5 px-2 text-center text-[12.5px] leading-[1.5] text-[#6b7280]">
+        This is a promotional offer. Reward fulfillment subject to deal completion and verification.
+      </p>
+    </section>
+
+    <!-- 6. Clean Minimal Footer -->
+    <footer class="w-full px-5 pt-6 pb-4 mt-4 border-t border-slate-100 text-center">
+      <nav aria-label="Footer Navigation" class="flex items-center justify-center gap-4 text-[13.5px] font-medium">
+        <a href="https://linkthem.net/aff_c?offer_id=4252&aff_id=208203" rel="noopener noreferrer" class="text-[#0a3d8f] hover:underline">Privacy</a>
+        <span class="text-slate-300 select-none" aria-hidden="true">&bull;</span>
+        <a href="https://linkthem.net/aff_c?offer_id=4252&aff_id=208203" rel="noopener noreferrer" class="text-[#0a3d8f] hover:underline">Terms</a>
+        <span class="text-slate-300 select-none" aria-hidden="true">&bull;</span>
+        <a href="https://linkthem.net/aff_c?offer_id=4252&aff_id=208203" rel="noopener noreferrer" class="text-[#0a3d8f] hover:underline">Support</a>
+      </nav>
+      <p class="mt-3 text-[12.5px] text-[#6b7280]">
+        &copy; Sam's Club. All rights reserved.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- 5. Floating Bottom Toast Notification -->
+  <div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-24px)] max-w-[410px] pointer-events-none">
+    <div
+      id="live-toast"
+      class="bg-white/95 backdrop-blur-sm border border-slate-200/90 shadow-[0_8px_24px_rgba(0,0,0,0.12)] rounded-full px-4 py-2.5 flex items-center justify-center gap-2.5 transition-opacity duration-300"
+    >
+      <span class="w-2.5 h-2.5 rounded-full bg-[#0a3d8f] animate-pulse shrink-0"></span>
+      <p id="live-toast-text" class="text-[13px] font-medium text-[#111827] truncate">
+        Jessica from Chicago just claimed her gift card 🛒
+      </p>
+    </div>
+  </div>
+
+  <!-- Live Toast Cycling Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const toastText = document.getElementById('live-toast-text');
+      const toastBox = document.getElementById('live-toast');
+
+      const claims = [
+        'Jessica from Chicago just claimed her gift card 🛒',
+        'David from Dallas just claimed his $500 reward 🎁',
+        'Rachel from Phoenix just claimed her gift card 🛒',
+        'Brandon from Atlanta just claimed his $500 reward 🎉',
+        'Megan from Orlando just claimed her gift card 🛒',
+        'Tyler from Denver just claimed his $500 reward 🎁'
+      ];
+
+      let index = 0;
+
+      setInterval(() => {
+        // Subtle fade out
+        toastBox.classList.add('opacity-0');
+        setTimeout(() => {
+          index = (index + 1) % claims.length;
+          toastText.textContent = claims[index];
+          // Fade back in
+          toastBox.classList.remove('opacity-0');
+        }, 300);
+      }, 4500);
+
+      // Interactive FAQ Accordion Toggle (default open)
+      const faqCards = document.querySelectorAll('.sams-faq-card');
+      faqCards.forEach((card) => {
+        const trigger = card.querySelector('.sams-faq-trigger');
+        const content = card.querySelector('.sams-faq-content');
+        const chevron = card.querySelector('.sams-faq-chevron');
+
+        trigger.addEventListener('click', () => {
+          const isOpen = card.getAttribute('data-open') === 'true';
+          if (isOpen) {
+            card.setAttribute('data-open', 'false');
+            trigger.setAttribute('aria-expanded', 'false');
+            content.classList.add('hidden');
+            chevron.classList.remove('rotate-180');
+          } else {
+            card.setAttribute('data-open', 'true');
+            trigger.setAttribute('aria-expanded', 'true');
+            content.classList.remove('hidden');
+            chevron.classList.add('rotate-180');
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
